@@ -230,7 +230,7 @@ The methodology I followed throughout this lab was:
 
 ---
 
-## Disclaimer
+## Disclaimer 
 
 This project is an educational lab designed to simulate selected Linux System Administration tasks.
 
